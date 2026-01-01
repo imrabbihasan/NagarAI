@@ -67,7 +67,7 @@
           <span class="lang-bn hidden">রাস্তায় গর্ত বা ড্রেন বন্ধ? শুধু একটি ছবি তুলুন। আমাদের এআই এটি কর্তৃপক্ষের কাছে
             পাঠাবে, এবং আপনি নিশ্চিত না করা পর্যন্ত আমরা টিকিট বন্ধ করব না।</span>
         </p>
-        <button class="btn btn-primary">
+        <button class="btn btn-primary" id="report-cta">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
@@ -87,6 +87,49 @@
           <div class="data-point dp-2"></div>
           <div class="data-point dp-3"></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Context Strip -->
+  <section class="context-strip" id="how-it-works">
+    <div class="container context-grid">
+      <div class="context-card glass">
+        <div class="context-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m17 3 4 4-4 4" />
+            <path d="m3 17 4 4 4-4" />
+            <path d="M21 7H8a4 4 0 0 0-4 4" />
+            <path d="M3 17h13a4 4 0 0 0 4-4" />
+          </svg>
+        </div>
+        <h3><span class="lang-en">You report in seconds</span><span class="lang-bn hidden">আপনি কয়েক সেকেন্ডে রিপোর্ট করেন</span></h3>
+        <p><span class="lang-en">Photo, category, and location are captured in one flow.</span><span class="lang-bn hidden">ছবি, বিভাগ ও অবস্থান একসাথে সংগ্রহ হয়।</span></p>
+      </div>
+      <div class="context-card glass">
+        <div class="context-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9" />
+            <path d="M12 4h9" />
+            <path d="M14 9h7" />
+            <path d="M3 17h2c2 0 3-1 3-3V7c0-2 1-3 3-3h2" />
+            <path d="M8 12h9" />
+          </svg>
+        </div>
+        <h3><span class="lang-en">AI routes intelligently</span><span class="lang-bn hidden">এআই বুদ্ধিমত্তার সাথে রাউট করে</span></h3>
+        <p><span class="lang-en">Computer vision + GPS auto-assigns to the right department.</span><span class="lang-bn hidden">কম্পিউটার ভিশন ও জিপিএস সঠিক বিভাগে পাঠায়।</span></p>
+      </div>
+      <div class="context-card glass">
+        <div class="context-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </div>
+        <h3><span class="lang-en">Closed only after you verify</span><span class="lang-bn hidden">আপনার যাচাইয়ের পরেই বন্ধ</span></h3>
+        <p><span class="lang-en">Status stays open until citizens approve the fix.</span><span class="lang-bn hidden">আপনার অনুমোদনের আগে টিকিট বন্ধ হয় না।</span></p>
       </div>
     </div>
   </section>
@@ -187,6 +230,16 @@
         <div class="feature-card glass">
           <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22c5-1 9-6 9-11V5l-9-3-9 3v6c0 5 4 10 9 11Z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg> <span class="lang-en">Citizen-verified closure</span><span class="lang-bn hidden">নাগরিক যাচাই ছাড়া বন্ধ নয়</span>
+          </h3>
+          <p><span class="lang-en">Tickets close only when residents approve the proof-of-fix.</span><span
+              class="lang-bn hidden">বাসিন্দাদের অনুমোদনেই টিকিট বন্ধ হয়।</span></p>
+        </div>
+        <div class="feature-card glass">
+          <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="8" y1="6" x2="21" y2="6" />
               <line x1="8" y1="12" x2="21" y2="12" />
               <line x1="8" y1="18" x2="21" y2="18" />
@@ -229,13 +282,22 @@
 
   <!-- Stats Ticker -->
   <div class="stats-ticker glass">
-    <div class="ticker-track">
-      <div class="ticker-item"><span class="live-dot"></span> 124 Potholes Fixed today</div>
-      <div class="ticker-item"><span class="live-dot"></span> 89 Drainage issues resolved</div>
-      <div class="ticker-item"><span class="live-dot"></span> Active in Ward 4</div>
-      <div class="ticker-item"><span class="live-dot"></span> 124 Potholes Fixed today</div> <!-- Duplicate for loop -->
-    </div>
+    <div class="ticker-track" id="ticker-track"></div>
   </div>
+
+  <!-- Status Legend -->
+  <section class="status-legend glass">
+    <div class="container legend-grid">
+      <h3 class="legend-title"><span class="lang-en">What each status means</span><span class="lang-bn hidden">প্রতিটি অবস্থার মানে</span></h3>
+      <ul class="legend-list">
+        <li><span class="legend-badge reported">Reported</span> <span class="legend-text lang-en">Received with photo and GPS.</span><span class="legend-text lang-bn hidden">ছবি ও জিপিএসসহ গ্রহণ করা হয়েছে।</span></li>
+        <li><span class="legend-badge assigned">Assigned</span> <span class="legend-text lang-en">Routed to the right department.</span><span class="legend-text lang-bn hidden">সঠিক বিভাগে পাঠানো হয়েছে।</span></li>
+        <li><span class="legend-badge progress">In Progress</span> <span class="legend-text lang-en">Field team is working.</span><span class="legend-text lang-bn hidden">মাঠ দল কাজ করছে।</span></li>
+        <li><span class="legend-badge verify">Awaiting Verification</span> <span class="legend-text lang-en">Proof uploaded; citizen review pending.</span><span class="legend-text lang-bn hidden">প্রমাণ আপলোড; নাগরিক পর্যালোচনা বাকি।</span></li>
+        <li><span class="legend-badge closed">Closed</span> <span class="legend-text lang-en">Citizen-approved fix.</span><span class="legend-text lang-bn hidden">নাগরিক অনুমোদিত সমাধান।</span></li>
+      </ul>
+    </div>
+  </section>
 
   <!-- Footer -->
   <footer id="contact" class="footer">
@@ -334,6 +396,56 @@
       </div>
     </div>
   </footer>
+
+  <!-- Report Modal -->
+  <div class="modal-overlay hidden" id="report-modal" aria-hidden="true">
+    <div class="modal glass">
+      <div class="modal-header">
+        <h3><span class="lang-en">Report an Issue</span><span class="lang-bn hidden">একটি সমস্যা রিপোর্ট করুন</span></h3>
+        <button class="btn-icon modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-steps">
+        <div class="step-indicator" id="step-indicator">1 / 3</div>
+        <div class="modal-step" data-step="1">
+          <label class="modal-label"><span class="lang-en">Upload a photo</span><span class="lang-bn hidden">একটি ছবি আপলোড করুন</span></label>
+          <div class="upload-box">
+            <input type="file" id="issue-photo" accept="image/*" />
+            <p class="upload-hint"><span class="lang-en">Drag & drop or click to browse.</span><span class="lang-bn hidden">ড্র্যাগ করুন বা ব্রাউজ করুন।</span></p>
+          </div>
+        </div>
+        <div class="modal-step hidden" data-step="2">
+          <label class="modal-label"><span class="lang-en">Pick a category</span><span class="lang-bn hidden">একটি বিভাগ বেছে নিন</span></label>
+          <div class="pill-row" id="category-pills">
+            <button type="button" class="pill" data-value="road">Road</button>
+            <button type="button" class="pill" data-value="drain">Drainage</button>
+            <button type="button" class="pill" data-value="electrical">Electrical</button>
+            <button type="button" class="pill" data-value="garbage">Garbage</button>
+          </div>
+        </div>
+        <div class="modal-step hidden" data-step="3">
+          <label class="modal-label"><span class="lang-en">Confirm location</span><span class="lang-bn hidden">অবস্থান নিশ্চিত করুন</span></label>
+          <div class="location-box">
+            <div class="location-row">
+              <span class="dot live-dot"></span>
+              <div>
+                <p class="location-title">GPS: <span id="mock-gps">23.6405, 88.8417</span></p>
+                <p class="location-sub">Chuadanga Ward 4 · Near Shapla Chattar</p>
+              </div>
+            </div>
+            <label class="modal-checkbox"><input type="checkbox" id="location-confirm" /> <span class="lang-en">This is correct</span><span class="lang-bn hidden">এটি সঠিক</span></label>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="prev-step"><span class="lang-en">Back</span><span class="lang-bn hidden">পেছনে</span></button>
+        <button class="btn btn-primary" id="next-step"><span class="lang-en">Next</span><span class="lang-bn hidden">পরবর্তী</span></button>
+      </div>
+      <p class="modal-footnote"><span class="lang-en">We only close tickets after you approve the fix.</span><span class="lang-bn hidden">আপনার অনুমোদনের পরেই টিকিট বন্ধ হয়।</span></p>
+    </div>
+  </div>
+
+  <!-- Language toast -->
+  <div class="lang-toast hidden" id="lang-toast">Language updated</div>
 
   <script type="module" src="/src/main.js"></script>
 </body>
